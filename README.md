@@ -94,5 +94,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/rajkrishnasah45/L-Codess/tree/master/0009-palindrome-number) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rajkrishnasah45/L-Codess/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
