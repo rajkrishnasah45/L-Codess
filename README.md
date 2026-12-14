@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/rajkrishnasah45/L-Codess/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/rajkrishnasah45/L-Codess/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/rajkrishnasah45/L-Codess/tree/master/0217-contains-duplicate) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/rajkrishnasah45/L-Codess/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/rajkrishnasah45/L-Codess/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/rajkrishnasah45/L-Codess/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/rajkrishnasah45/L-Codess/tree/master/2301-match-substring-after-replacement) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rajkrishnasah45/L-Codess/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/rajkrishnasah45/L-Codess/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Greedy
 |  |
 | ------- |
@@ -97,4 +99,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/rajkrishnasah45/L-Codess/tree/master/0009-palindrome-number) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rajkrishnasah45/L-Codess/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/rajkrishnasah45/L-Codess/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
