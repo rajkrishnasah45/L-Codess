@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/rajkrishnasah45/L-Codess/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/rajkrishnasah45/L-Codess/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/rajkrishnasah45/L-Codess/tree/master/0217-contains-duplicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/rajkrishnasah45/L-Codess/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/rajkrishnasah45/L-Codess/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/rajkrishnasah45/L-Codess/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/rajkrishnasah45/L-Codess/tree/master/2295-replace-elements-in-an-array) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/rajkrishnasah45/L-Codess/tree/master/0094-binary-tree-inorder-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rajkrishnasah45/L-Codess/tree/master/0104-maximum-depth-of-binary-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/rajkrishnasah45/L-Codess/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rajkrishnasah45/L-Codess/tree/master/0104-maximum-depth-of-binary-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/rajkrishnasah45/L-Codess/tree/master/1992-find-all-groups-of-farmland) |
 ## String Matching
 |  |
 | ------- |
@@ -102,5 +105,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/rajkrishnasah45/L-Codess/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/rajkrishnasah45/L-Codess/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
