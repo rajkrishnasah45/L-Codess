@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/rajkrishnasah45/L-Codess/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/rajkrishnasah45/L-Codess/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/rajkrishnasah45/L-Codess/tree/master/0217-contains-duplicate) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/rajkrishnasah45/L-Codess/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/rajkrishnasah45/L-Codess/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/rajkrishnasah45/L-Codess/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/rajkrishnasah45/L-Codess/tree/master/2256-minimum-average-difference) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/rajkrishnasah45/L-Codess/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/rajkrishnasah45/L-Codess/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rajkrishnasah45/L-Codess/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/rajkrishnasah45/L-Codess/tree/master/2301-match-substring-after-replacement) |
 ## Dynamic Programming
@@ -121,4 +123,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rajkrishnasah45/L-Codess/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Two Pointers
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/rajkrishnasah45/L-Codess/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
