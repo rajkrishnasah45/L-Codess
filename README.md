@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/rajkrishnasah45/L-Codess/tree/master/0136-single-number) |
+| [0672-bulb-switcher-ii](https://github.com/rajkrishnasah45/L-Codess/tree/master/0672-bulb-switcher-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/rajkrishnasah45/L-Codess/tree/master/0094-binary-tree-inorder-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rajkrishnasah45/L-Codess/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/rajkrishnasah45/L-Codess/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/rajkrishnasah45/L-Codess/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rajkrishnasah45/L-Codess/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/rajkrishnasah45/L-Codess/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/rajkrishnasah45/L-Codess/tree/master/1992-find-all-groups-of-farmland) |
 ## String Matching
 |  |
@@ -117,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/rajkrishnasah45/L-Codess/tree/master/0009-palindrome-number) |
 | [0319-bulb-switcher](https://github.com/rajkrishnasah45/L-Codess/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/rajkrishnasah45/L-Codess/tree/master/0672-bulb-switcher-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rajkrishnasah45/L-Codess/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Matrix
 |  |
