@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rajkrishnasah45/L-Codess/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rajkrishnasah45/L-Codess/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rajkrishnasah45/L-Codess/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/rajkrishnasah45/L-Codess/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/rajkrishnasah45/L-Codess/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Bit Manipulation
 |  |
@@ -33,12 +34,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2262-total-appeal-of-a-string](https://github.com/rajkrishnasah45/L-Codess/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/rajkrishnasah45/L-Codess/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/rajkrishnasah45/L-Codess/tree/master/2301-match-substring-after-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/rajkrishnasah45/L-Codess/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/rajkrishnasah45/L-Codess/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/rajkrishnasah45/L-Codess/tree/master/0217-contains-duplicate) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rajkrishnasah45/L-Codess/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/rajkrishnasah45/L-Codess/tree/master/3842-toggle-light-bulbs) |
 ## Stack
 |  |
 | ------- |
@@ -115,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/rajkrishnasah45/L-Codess/tree/master/2295-replace-elements-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/rajkrishnasah45/L-Codess/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
